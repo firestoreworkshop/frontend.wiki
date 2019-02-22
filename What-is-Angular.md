@@ -2,7 +2,7 @@ This is not a deep overview, just to enough for the workshop.
 
 Angular is a frontend framework. Instead of building everything from scratch you start with a set of easy to use tools and can focus on actually crating what you want/need. That's the point of angular
 
-You write Angular in TypeScript with is JavaScript, just better in ewvery remark.
+You write Angular in TypeScript with is JavaScript, just better in every remark. You can also just write JS in TS and it works if you want.
 
 Angular has roughly 3 things we need to think about for now:
 * Components = for displaying things
