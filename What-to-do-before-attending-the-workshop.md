@@ -1,0 +1,10 @@
+You will need a few tools installed before attending. Install any of the following thay you have not installed
+* Git
+* Node (LTS)
+* Angular CLI
+
+Then clone/download this repo locally
+
+NPM install it all
+
+Check that it runs with ng serve, and open localhost:4200 to chek if it woks
