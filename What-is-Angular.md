@@ -4,7 +4,7 @@ Angular is a frontend framework. Instead of building everything from scratch you
 
 Angular has roughly 3 things we need to think about for now:
 * Components = for displaying things
-* Services = for your complex logic can talking with the backend
+* Services = for your complex logic, and talking with the backend
 * Modules = a collection of components and services
 
 Everything you see is a component. Its a collection of UI elements with some code. It has a TS file for code, a HTML file for the html and a CSS/SCSS file for styling. It can be easily reused multiple time. A component should not have any complex logic inside it.
