@@ -8,3 +8,7 @@ Then clone/download this repo locally
 NPM install it all
 
 Check that it runs with ng serve, and open localhost:4200 to chek if it woks
+
+Create a google account and login to firebase.com
+We will create the project togheter, but you can create a project before you arrive if you want to
+
