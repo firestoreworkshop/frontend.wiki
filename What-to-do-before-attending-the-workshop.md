@@ -2,6 +2,7 @@ You will need a few tools installed before attending. Install any of the followi
 * Git
 * Node (LTS)
 * Angular CLI
+* A good front end editor (we suggest VSCode)
 
 Then clone/download this repo locally
 
