@@ -8,4 +8,4 @@ Open it
 
 Under project overview Click on the "Add an app to get started" for web
 Copty content between var config = { and }
-Paste that into your enviorment.ts file
+Paste that into your enviorment.ts file after firebase: {
