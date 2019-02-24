@@ -19,5 +19,5 @@ Want to learn Angular properly? We highly recommend this course: https://www.ude
 It’s big, but is has it all, and you are ready to develop after just the first ⅓ of the course.
 
 RXJS?
-
+A stream of data. For this workshop its a stream of data and updates to that data from the database (firestore)
 
