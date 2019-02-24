@@ -1,1 +1,1 @@
-TODO
+NB! You can saifly check in you firebae API key to sourecrontrol. it's not a secret, just an identifier
