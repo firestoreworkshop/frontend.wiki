@@ -15,6 +15,10 @@ A service handles more of the complex logic and is responsible for talking with 
 
 A module is just a series of components and services strapped together. Makes it easy to separate larger parts of the website like different pages.
 
+## Sending data into and out of components
+* Send data into component using `@Input() whatToInput` in the component and `[whatToInput]="'Some text'"` in the html
+* Send it to a shared service and have the component retrive it from the service
+
 Want to learn Angular properly? We highly recommend this course: https://www.udemy.com/the-complete-guide-to-angular-2/
 It’s big, but is has it all, and you are ready to develop after just the first ⅓ of the course.
 
