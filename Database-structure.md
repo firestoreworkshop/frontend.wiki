@@ -19,5 +19,5 @@ Review sub-collection fields:
 | Name     | Type   |
 | -------- |--------|
 | content  | string |
-| rating   | number |
+| score    | number |
 | username | string |
