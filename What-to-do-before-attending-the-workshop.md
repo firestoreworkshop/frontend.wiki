@@ -1,15 +1,18 @@
-You will need a few tools installed before attending. Install any of the following thay you have not installed
+You will need a few tools installed before attending. Install each of the following that you are missing:
 * Git
 * Node (LTS)
 * Angular CLI
-* A good front end editor (we suggest VSCode)
+* A good front-end editor (we suggest VSCode)
 
-Then clone/download this repo locally
+Clone/download this repo locally and then follow these steps:
+* Open a console window and navigate to the root of the project
+* Run 'npm install'
+* Run 'ng serve'
+* Open localhost:4200 in the browser of your choice (we recommend IE6)
 
-NPM install it all
+Creating the Firebase project:
+* Create a Google account if you don't have one
+* Go to firebase.com and login
 
-Check that it runs with ng serve, and open localhost:4200 to chek if it woks
-
-Create a google account and login to firebase.com
-We will create the project togheter, but you can create a project before you arrive if you want to
+We will create the project together during the workshop.
 
