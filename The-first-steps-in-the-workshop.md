@@ -15,4 +15,5 @@ In firebase console goto databse. Then create the firestore database in test mod
 
 goto cloud firestore /| create new collection named "resturants" (NB you can't change the name after is created, check your spelling)
 
+TODO here show structure
 Add a few documents with a resturant and give them a "name" field and a cool name
