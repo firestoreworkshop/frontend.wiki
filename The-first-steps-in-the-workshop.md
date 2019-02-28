@@ -16,4 +16,4 @@ Back in the Firebase console, go to database. Then create the Firestore database
 Navigate to cloud Firestore /| create new collection named "restaurants" (NB you can't change the name after is created, check your spelling)
 
 Add a few documents (restaurants) with give them a "name" field and a cool name, as well as a description.
-See this [link](https://github.com/firestoreworkshop/frontend/wiki/Database-structure)for the final database structure.
+See this [link](https://github.com/firestoreworkshop/frontend/wiki/Database-structure) for the final database structure.
