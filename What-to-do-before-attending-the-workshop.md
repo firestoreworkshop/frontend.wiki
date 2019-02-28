@@ -1,8 +1,8 @@
 You will need a few tools installed before attending. Install each of the following that you are missing:
-* Git
-* Node (LTS)
-* Angular CLI
-* A good front-end editor (we suggest VSCode)
+* [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
+* [node (LTS)](https://nodejs.org/en/download/)
+* Angular CLI - run npm install -g @angular/cli in command line
+* A good front-end editor (we suggest [VSCode](https://code.visualstudio.com/))
 
 
 Clone/download this repo locally and then follow these steps:
