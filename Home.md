@@ -6,3 +6,4 @@ Welcome to the frontend wiki!
 * [The first steps of the workshop](https://github.com/firestoreworkshop/frontend/wiki/The-first-steps-of-the-workshop)
 * [Publish webpage to firebase](https://github.com/firestoreworkshop/frontend/wiki/Publish-webpage-to-firebase)
 * [Going beyond the workshop](https://github.com/firestoreworkshop/frontend/wiki/Going-beyond-the-workshop)
+* In case nothing works, try [this](http://stackblitz.com/github/firestoreworkshop/frontend/)
