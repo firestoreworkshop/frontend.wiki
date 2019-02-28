@@ -9,7 +9,7 @@ Clone/download this repo locally and then follow these steps:
 * Open a console window and navigate to the root of the project
 * Run 'npm install'
 * Run 'ng serve'
-* Open localhost:4200 in the browser of your choice (we recommend IE6)
+* Open [localhost:4200](localhost:4200) in the browser of your choice (we recommend IE6)
 
 
 Creating the Firebase project:
