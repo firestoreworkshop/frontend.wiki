@@ -16,6 +16,8 @@ Restaurant collection fields:
 
 Review sub-collection fields:
 
-| Name          | Type    |
-| ------------- |---------|
-|  |  |
+| Name     | Type   |
+| -------- |--------|
+| content  | string |
+| rating   | number |
+| username | string |
