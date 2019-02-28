@@ -1,6 +1,6 @@
 Open firebase.com
 
-Click 'Go to concole' in the top right
+Click 'Go to console' in the top right
 
 Create a project with a cool and unique name
 
