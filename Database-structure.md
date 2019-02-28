@@ -13,3 +13,9 @@ Restaurant collection fields:
 | freeDelivery  | boolean |
 | imageUrl      | string  |
 | michelinStars | number  |
+
+Review sub-collection fields:
+
+| Name          | Type    |
+| ------------- |---------|
+|  |  |
