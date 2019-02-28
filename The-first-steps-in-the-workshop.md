@@ -1,19 +1,19 @@
 Open firebase.com
 
-Go to concole on tyop right
+Click 'Go to concole' in the top right
 
-Create a project with a cool name
+Create a project with a cool and unique name
 
 Open it
 
-Under project overview Click on the "Add an app to get started" for web
-Copty content between var config = { and }
-Paste that into your enviorment.ts file after firebase: {
+Under the project overview, click on the 'Add an app to get started' for web
+Copy the content between var config = { and }
+Paste that into your src/environment/environment.ts file after firebase: {
 
 
-In firebase console goto databse. Then create the firestore database in test mode.
+Back in the Firebase console, go to database. Then create the Firestore database in test mode.
 
-goto cloud firestore /| create new collection named "resturants" (NB you can't change the name after is created, check your spelling)
+Navigate to cloud Firestore /| create new collection named "restaurants" (NB you can't change the name after is created, check your spelling)
 
-TODO here show structure
-Add a few documents with a resturant and give them a "name" field and a cool name
+Add a few documents (restaurants) with give them a "name" field and a cool name, as well as a description.
+See this [link](https://github.com/firestoreworkshop/frontend/wiki/Database-structure)for the final database structure.
