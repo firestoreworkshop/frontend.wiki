@@ -1,0 +1,14 @@
+This is a guideline to replicate the database structure we will be using in our examples. 
+Feel free to deviate from this model, but be aware that the Angular code will need to be adjusted to match.
+
+To avoid any spelling errors, you can copy the names of the fields below.
+
+Restaurant collection fields:
+| Name          | Type    |
+| ------------- |---------|
+| name          | string  |
+| description   | string  |
+| averagePrice  | number  |
+| freeDelivery  | boolean |
+| imageUrl      | string  |
+| michelinStars | number  |
