@@ -14,7 +14,7 @@ To avoid any spelling errors, you can copy the names of the fields below.
 | imageUrl      | string  |
 | michelinStars | number  |
 
-**Review **sub-collection fields:
+**Review** sub-collection fields:
 
 | Name     | Type   |
 | -------- |--------|
