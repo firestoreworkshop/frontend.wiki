@@ -1,4 +1,4 @@
-This is not a deep overview, just to enough for the workshop.
+**NB! This is not a deep overview, just to enough for the workshop.**
 
 Angular is a frontend framework. Instead of building everything from scratch you start with a set of easy to use tools and can focus on actually crating what you want/need. That's the point of angular
 
@@ -22,6 +22,5 @@ A module is just a series of components and services strapped together. Makes it
 Want to learn Angular properly? We highly recommend this course: https://www.udemy.com/the-complete-guide-to-angular-2/
 It’s big, but is has it all, and you are ready to develop after just the first ⅓ of the course.
 
-RXJS?
-A stream of data. For this workshop its a stream of data and updates to that data from the database (firestore)
-
+## RXJS
+RxJS is a library for handling streams of data, like the data from firestore, with live updates.The data is received when it's ready (using a subscription) and any changes will also be received until you unsubscribe or exit the page.
