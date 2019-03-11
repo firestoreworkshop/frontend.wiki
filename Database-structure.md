@@ -3,7 +3,7 @@ Feel free to deviate from this model, but be aware that the Angular code will ne
 
 To avoid any spelling errors, you can copy the names of the fields below.
 
-**Restaurant **collection fields:
+**Restaurant** collection fields:
 
 | Name          | Type    |
 | ------------- |---------|
