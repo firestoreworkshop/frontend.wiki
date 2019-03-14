@@ -16,7 +16,8 @@ We've added some data, now it's time show it. The premade code is almost finishe
 
 # Task 4
 ### Filtering and sorting data - Hardcoded
-We will add a query parameter, hardcoded, to filter out certain restaurants from our view
+We will add a query parameter, hardcoded, to filter out certain restaurants from our view  
+_bonus task: order the restaurants by name_
 
 # Task 4.5
 ### Filtering and sorting data - Searchbox
