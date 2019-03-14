@@ -2,7 +2,7 @@ Before attempting these first steps, follow these [instructions](https://github.
 
 # Firebase Console
 
-Open [firebase.com](firebase.com)
+Open [firebase.google.com/](https://firebase.google.com/)
 
 Click 'Go to console' in the top right
 
