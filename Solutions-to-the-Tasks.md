@@ -7,7 +7,8 @@ LINK TO WIKI PAGE TODO
 LINK TO DATA AND prz screen of data in DB + link to firestore?
 
 # Task 3
-TODO CODE (condig and get)
+https://github.com/firestoreworkshop/frontend/wiki/The-first-steps-of-the-workshop
+
 
 # Task 4
 TODO CODE
