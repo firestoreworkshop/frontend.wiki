@@ -21,4 +21,12 @@ See this [link](https://github.com/firestoreworkshop/frontend/wiki/Database-stru
 
 -------------
 
-TODO get fronten up and spinning
+# The Frontend
+
+In home.component.ts, add this to the function named updateQuery():
+```    
+this.restaurants = this.firestore.collection<Restaurant>(
+      'restaurants',
+      (reference => reference)
+).snapshotChanges().pipe(map(stream => this.mapStream(stream)));
+```
