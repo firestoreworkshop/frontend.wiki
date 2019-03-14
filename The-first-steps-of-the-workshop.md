@@ -1,5 +1,6 @@
 Before attempting these first steps, follow these [instructions](https://github.com/firestoreworkshop/frontend/wiki/What-to-do-before-attending-the-workshop).
-Have you done them? Good, you may proceed.
+
+# Firebase Console
 
 Open firebase.com
 
