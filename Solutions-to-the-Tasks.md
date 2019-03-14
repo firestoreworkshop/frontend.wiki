@@ -1,20 +1,62 @@
-Bla bla intro TODO
+Here you can find a solution to the tasks in the Workshop. It is possible to solve it in many different ways, and the ones below are just a suggestion. 
 
 # Task 1
-LINK TO WIKI PAGE TODO
+[The fist streps](https://github.com/firestoreworkshop/frontend/wiki/The-first-steps-of-the-workshop)
 
 # Task 2
-LINK TO DATA AND prz screen of data in DB + link to firestore?
+[The fist streps](https://github.com/firestoreworkshop/frontend/wiki/The-first-steps-of-the-workshop)
+[Data structure in Firestore](https://github.com/firestoreworkshop/frontend/wiki/Database-structure)
 
 # Task 3
-https://github.com/firestoreworkshop/frontend/wiki/The-first-steps-of-the-workshop
-
+[The fist streps](https://github.com/firestoreworkshop/frontend/wiki/The-first-steps-of-the-workshop)
 
 # Task 4
-TODO CODE
+```
+updateQuery() {
+    this.restaurants = this.firestore.collection<Restaurant>(
+      'restaurants',
+      (reference => reference.where('freeDelivery', '==', true).where('averagePrice', '<', 500))
+    ).snapshotChanges().pipe(map(stream => this.mapStream(stream)));
+  }
+```
+
+### Bonus of adding orderBy
+```
+  updateQuery() {
+    this.restaurants = this.firestore.collection<Restaurant>(
+      'restaurants',
+      (reference => reference.where('freeDelivery', '==', true).where('averagePrice', '<', 500).orderBy('averagePrice'))
+    ).snapshotChanges().pipe(map(stream => this.mapStream(stream)));
+  }
+```
 
 # Task 4.5
-TODO Code
+```  
+createQuery(reference: Query) {
+    if (!this.searchEnabled) {
+      return reference = reference.orderBy('averagePrice', 'asc');
+    }
+
+    if (this.freeDelivery) {
+      reference = reference.where('freeDelivery', '==', this.freeDelivery);
+    }
+    if (this.isAmerican) {
+      reference = reference.where('isAmerican', '==', this.isAmerican);
+    }
+    reference = reference
+      .where('averagePrice', '>=', this.minPrice)
+      .where('averagePrice', '<=', this.maxPrice)
+      .orderBy('averagePrice', 'asc');
+    return reference;
+  }
+
+  updateQuery() {
+    this.restaurants = this.firestore.collection<Restaurant>(
+      'restaurants',
+      (reference => this.createQuery(reference))
+    ).snapshotChanges().pipe(map(stream => this.mapStream(stream)));
+  }
+```
 
 # Task 5
 TODO CODE
