@@ -59,16 +59,42 @@ createQuery(reference: Query) {
 ```
 
 # Task 5
-TODO CODE
+Go to the file `restaurant.component.ts` 
+```
+  loadRestaurant() {
+    this.restaurant = this.firestore.collection<Restaurant>(
+      'restaurants'
+    ).doc<Restaurant>(this.id).valueChanges();
+  }
+```
 
 # Task 6
-TODO CODE
+In `reviews.component.ts`
+```
+  ngOnInit() {
+    this.reviews = this.firestore.collection<Restaurant>(
+      'restaurants'
+    ).doc<Restaurant>(this.id).collection<Review>('reviews').valueChanges();
+  }
+```
 
 # Task 7
-WIKI LINK TODO!
+[Comments data structure](https://github.com/firestoreworkshop/frontend/wiki/Database-structure)
+
+In `add-review.component.ts`
+```
+  addReview() {
+    this.firestore.collection<Restaurant>(
+      'restaurants'
+    ).doc<Restaurant>(this.data.id).collection<Review>('reviews').add({
+      score: this.score,
+      username: this.username,
+      content: this.content
+    }).then(() => {
+      this.dialogRef.close();
+    });
+  }
+```
 
 # Task ∞
-No sollution
-
-# Going even further
-TODO LINK?
+[Answer](https://i.imgur.com/XOBpGNB.gif?noredirect)
