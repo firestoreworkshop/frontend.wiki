@@ -71,6 +71,7 @@ Go to the file `restaurant.component.ts`
 ```
 
 # Task 6
+### Show comments
 In `reviews.component.ts`
 ```
   ngOnInit() {
@@ -80,7 +81,7 @@ In `reviews.component.ts`
   }
 ```
 
-# Task 7
+### Add Comments
 [Comments data structure](https://github.com/firestoreworkshop/frontend/wiki/Database-structure)
 
 In `add-review.component.ts`
@@ -97,6 +98,9 @@ In `add-review.component.ts`
     });
   }
 ```
+
+# Task 7
+[Publish tutorial](https://github.com/firestoreworkshop/frontend/wiki/Publish-webpage-to-firebase)
 
 # Task ∞
 [Answer](https://i.imgur.com/XOBpGNB.gif?noredirect)
