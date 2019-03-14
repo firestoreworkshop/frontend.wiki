@@ -5,6 +5,7 @@ Here you can find a solution to the tasks in the Workshop. It is possible to sol
 
 # Task 2
 [The fist streps](https://github.com/firestoreworkshop/frontend/wiki/The-first-steps-of-the-workshop)
+
 Here is the data structure:
 [Data structure in Firestore](https://github.com/firestoreworkshop/frontend/wiki/Database-structure)
 
