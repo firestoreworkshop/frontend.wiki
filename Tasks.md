@@ -16,14 +16,22 @@ We've added some data, now it's time show it. The premade code is almost finishe
 
 # Task 4
 ### Filtering and sorting data - Hardcoded
-
+We will add a query parameter, hardcoded, to filter out certain restaurants from our view
 
 # Task 4.5
+### Filtering and sorting data - Searchbox
+Now we will add functionality to the searchbox, allowing us to search based on several criterias. 
 
 # Task 5
+### Open and show details page
+It's time to take a closer look at the individual restaurants. How can we access the data of a specific document?
 
 # Task 6
+### Add comments as a sub collection
+Documents can have sub-collections. This time we will add some comments to our restaurant pages
 
 # Task 7
+### Host it on firebase
+What is your neighbour up to? We'll host our solutions, share the links, and leave some snarky comments on each others restaurants
 
 # Task ∞
