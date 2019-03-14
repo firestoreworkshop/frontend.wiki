@@ -6,12 +6,7 @@ Create a project with a cool and unique name
 
 Open it
 
-Under the project overview, click on the 'Add an app to get started' for web
-Copy the content between var config = { and }
-Paste that into your src/environment/environment.ts file after firebase: {
-
-
-Back in the Firebase console, go to database. Then create the Firestore database in test mode.
+In the Firebase console, go to database. Then create the Firestore database in test mode.
 
 Navigate to cloud Firestore /| create new collection named "restaurants" (NB you can't change the name after is created, check your spelling)
 
@@ -23,6 +18,19 @@ See this [link](https://github.com/firestoreworkshop/frontend/wiki/Database-stru
 
 # The Frontend
 
+Clone or download the code
+
+Open in your favorite editor (reccomen VSCODE)
+
+Open folder in terminal and:
+1. `npm install`
+2. `npm run start`
+3. Open localhost:4200 in the browser of your choice (we recommend IE6)
+
+### In Firebase
+Under the project overview (frontpage of console), click on the 'Add an app to get started' for web Copy the content between var config = { and } Paste that into your src/environment/environment.ts file after firebase: {
+
+### (Next task) 
 In home.component.ts, add this to the function named updateQuery():
 ```    
 this.restaurants = this.firestore.collection<Restaurant>(
