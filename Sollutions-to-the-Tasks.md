@@ -25,4 +25,7 @@ TODO CODE
 WIKI LINK TODO!
 
 # Task ∞
-WIKI LINK!
+No sollution
+
+# Going even further
+TODO LINK?
