@@ -30,7 +30,7 @@ Open folder in terminal and:
 ### In Firebase
 Under the project overview (frontpage of console), click on the 'Add an app to get started' for web Copy the content between var config = { and } Paste that into your src/environment/environment.ts file after firebase: {
 
-### (Next task) 
+### Get and display data
 In home.component.ts, add this to the function named updateQuery():
 ```    
 this.restaurants = this.firestore.collection<Restaurant>(
