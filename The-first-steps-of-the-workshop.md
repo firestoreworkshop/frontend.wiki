@@ -2,19 +2,19 @@ Before attempting these first steps, follow these [instructions](https://github.
 
 # Firebase Console
 
-Open [firebase.google.com/](https://firebase.google.com/)
+1. Open [firebase.google.com/](https://firebase.google.com/)
 
-Click 'Go to console' in the top right
+2. Click 'Go to console' in the top right
 
-Create a project with a cool and unique name
+3. Create a project with a cool and unique name
 
-Open it
+4. Open it
 
-In the Firebase console, go to database. Then create the Firestore database in test mode.
+5. In the Firebase console, go to database. Then create the Firestore database in test mode.
 
-Navigate to cloud Firestore /| create new collection named "restaurants" (NB you can't change the name after is created, check your spelling)
+6. Navigate to cloud Firestore /| create new collection named "restaurants" (NB you can't change the name after is created, check your spelling)
 
-Add a few documents (restaurants) with give them a "name" field and a cool name, as well as a description.
+7. Add a few documents (restaurants) with give them a "name" field and a cool name, as well as a description.
 See this [link](https://github.com/firestoreworkshop/frontend/wiki/Database-structure) for the final database structure.
 
 
