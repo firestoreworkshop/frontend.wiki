@@ -30,6 +30,8 @@ It's time to take a closer look at the individual restaurants. How can we access
 # Task 6
 ### Add comments as a sub collection
 Documents can have sub-collections. This time we will add some comments to our restaurant pages
+### Show comments
+Should we be able to see the comments as well? 
 
 # Task 7
 ### Host it on firebase
