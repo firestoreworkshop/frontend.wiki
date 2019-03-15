@@ -14,8 +14,6 @@ Clone/download this repo locally and then follow these steps:
 
 Creating the Firebase project:
 * Create a Google account if you don't have one
-* Go to firebase.com and login
-
 
 We will create the project together during the workshop.
 
