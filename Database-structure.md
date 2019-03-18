@@ -21,3 +21,5 @@ To avoid any spelling errors, you can copy the names of the fields below.
 | content  | string |
 | score    | number |
 | username | string |
+
+You can also find the data structures in the frontend code in the folder named interfaces
