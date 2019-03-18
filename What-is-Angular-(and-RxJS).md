@@ -8,7 +8,7 @@ Angular has roughly 3 things we need to think about for now:
 * Components = for displaying things
 * Modules = a collection of components, and other stuff we don't cover
 
-Everything you see is a component. Its a collection of UI elements with some code. It has a TypeScript file for code, a HTML file for the html and a CSS/SCSS file for styling. It can be easily reused multiple time. A component should not have any complex logic inside it.
+Everything you see is a component. Its a collection of UI elements with some code. It has a TypeScript file for code, a HTML file for the html and a CSS/SCSS file for styling. It can be easily reused multiple time. A component should not have any complex logic inside it (But for this workshop we will break this rule a bit).
 
 A module is just a series of components and other stuff we don't cover strapped together. Makes it easy to separate larger parts of the website like different pages, and reuse parts of pages on other pages.
 
