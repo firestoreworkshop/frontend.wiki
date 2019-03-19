@@ -3,7 +3,7 @@ Feel free to deviate from this model, but be aware that the Angular code will ne
 
 To avoid any spelling errors, you can copy the names of the fields below.
 
-**Restaurants** collection fields:
+**restaurants** collection fields:
 
 | Name          | Type    |
 | ------------- |---------|
@@ -15,7 +15,7 @@ To avoid any spelling errors, you can copy the names of the fields below.
 | michelinStars | number  |
 | isAmerican    | boolean |
 
-**Reviews** sub-collection fields:
+**reviews** sub-collection fields:
 
 | Name     | Type   |
 | -------- |--------|
