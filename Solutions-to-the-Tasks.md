@@ -62,8 +62,10 @@ createQuery(reference: Query) {
     ).snapshotChanges().pipe(map(stream => this.mapStream(stream)));
   }
 ```
-
 # Task 5
+[Publish tutorial](https://github.com/firestoreworkshop/frontend/wiki/Publish-webpage-to-firebase)
+
+# Task 6
 Go to the file `restaurant.component.ts`
 ```
   loadRestaurant() {
@@ -73,7 +75,7 @@ Go to the file `restaurant.component.ts`
   }
 ```
 
-# Task 6
+# Task 7
 ### Show comments
 In `reviews.component.ts`
 ```
@@ -101,9 +103,6 @@ In `add-review.component.ts`
     });
   }
 ```
-
-# Task 7
-[Publish tutorial](https://github.com/firestoreworkshop/frontend/wiki/Publish-webpage-to-firebase)
 
 # Task ∞
 [Answer](https://i.imgur.com/XOBpGNB.gif?noredirect)
