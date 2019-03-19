@@ -17,6 +17,7 @@ Creating the Firebase project:
 
 We will create the project together during the workshop.
 
+## Extra reading
 We suggest your read these pages, it is not required, but it will make the workshop easier and more fun:
 * [What is Firebase & Firestore](https://github.com/firestoreworkshop/frontend/wiki/What-is-Firebase-&-Firestore)
 * [What is Angular](https://github.com/firestoreworkshop/frontend/wiki/What-is-Angular-(and-RxJS))
