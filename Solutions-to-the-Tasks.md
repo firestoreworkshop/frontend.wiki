@@ -39,7 +39,7 @@ In ` home.component.ts`:
 ```  
 createQuery(reference: Query) {
     if (!this.searchEnabled) {
-      return reference = reference.orderBy('averagePrice', 'asc');
+      return reference.orderBy('averagePrice', 'asc');
     }
 
     if (this.freeDelivery) {
