@@ -47,3 +47,5 @@ Should we be able to see the comments as well?
 [Solution](https://github.com/firestoreworkshop/frontend/wiki/Solutions-to-the-Tasks#add-comments)
 
 # Task ∞
+### To infinity and beyond!
+Go wild, what can you manage to make?
