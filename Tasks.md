@@ -29,21 +29,21 @@ Now we will add functionality to the searchbox, allowing us to search based on s
 [Solution](https://github.com/firestoreworkshop/frontend/wiki/Solutions-to-the-Tasks#task-45)
 
 # Task 5
-### Open and show details page
-It's time to take a closer look at the individual restaurants. How can we access the data of a specific document?  
+### Host it on firebase
+What is your neighbour up to? We'll host our solutions, share the links, and leave some snarky comments on each others restaurants  
 [Solution](https://github.com/firestoreworkshop/frontend/wiki/Solutions-to-the-Tasks#task-5)
 
 # Task 6
+### Open and show details page
+It's time to take a closer look at the individual restaurants. How can we access the data of a specific document?  
+[Solution](https://github.com/firestoreworkshop/frontend/wiki/Solutions-to-the-Tasks#task-6)
+
+# Task 7
 ### Add comments as a sub collection
 Documents can have sub-collections. This time we will add some comments to our restaurant pages  
 [Solution](https://github.com/firestoreworkshop/frontend/wiki/Solutions-to-the-Tasks#show-comments)
 ### Show comments
 Should we be able to see the comments as well?  
 [Solution](https://github.com/firestoreworkshop/frontend/wiki/Solutions-to-the-Tasks#add-comments)
-
-# Task 7
-### Host it on firebase
-What is your neighbour up to? We'll host our solutions, share the links, and leave some snarky comments on each others restaurants  
-[Solution](https://github.com/firestoreworkshop/frontend/wiki/Solutions-to-the-Tasks#task-7)
 
 # Task ∞
