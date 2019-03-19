@@ -13,6 +13,7 @@ Here is the data structure:
 [The first streps](https://github.com/firestoreworkshop/frontend/wiki/The-first-steps-of-the-workshop)
 
 # Task 4
+In ` home.component.ts`:
 ```
 updateQuery() {
     this.restaurants = this.firestore.collection<Restaurant>(
@@ -23,6 +24,7 @@ updateQuery() {
 ```
 
 ### Bonus of adding orderBy
+In ` home.component.ts`:
 ```
   updateQuery() {
     this.restaurants = this.firestore.collection<Restaurant>(
@@ -33,6 +35,7 @@ updateQuery() {
 ```
 
 # Task 4.5
+In ` home.component.ts`:
 ```  
 createQuery(reference: Query) {
     if (!this.searchEnabled) {
@@ -61,7 +64,7 @@ createQuery(reference: Query) {
 ```
 
 # Task 5
-Go to the file `restaurant.component.ts` 
+Go to the file `restaurant.component.ts`
 ```
   loadRestaurant() {
     this.restaurant = this.firestore.collection<Restaurant>(
