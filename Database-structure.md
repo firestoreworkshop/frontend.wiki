@@ -13,6 +13,7 @@ To avoid any spelling errors, you can copy the names of the fields below.
 | freeDelivery  | boolean |
 | imageUrl      | string  |
 | michelinStars | number  |
+| isAmerican    | boolean |
 
 **Reviews** sub-collection fields:
 
