@@ -18,7 +18,7 @@ See this [link](https://github.com/firestoreworkshop/frontend/wiki/Database-stru
 
 Clone or download the code
 
-Open in your favorite editor (reccomen VSCODE)
+Open in your favourite editor (we reccomend VSCODE)
 
 Open folder in terminal and:
 1. `npm install`
