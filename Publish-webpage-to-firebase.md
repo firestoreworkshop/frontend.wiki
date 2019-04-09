@@ -8,6 +8,8 @@ https://alligator.io/angular/deploying-angular-app-to-firebase/
 6. `firebase deploy`
 7. Go to firebase -> the project -> Hosting -> open link
 
+If you want to re-deply, then redo step 5 to 7
+
 
 
 
