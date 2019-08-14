@@ -1,16 +1,16 @@
 Here you can find a solution to the tasks in the Workshop. It is possible to solve it in many different ways, and the ones below are just a suggestion. 
 
 # Task 1
-[The first streps](https://github.com/firestoreworkshop/frontend/wiki/The-first-steps-of-the-workshop)
+[The first steps](https://github.com/firestoreworkshop/frontend/wiki/The-first-steps-of-the-workshop)
 
 # Task 2
-[The first streps](https://github.com/firestoreworkshop/frontend/wiki/The-first-steps-of-the-workshop)
+[The first steps](https://github.com/firestoreworkshop/frontend/wiki/The-first-steps-of-the-workshop)
 
 Here is the data structure:
 [Data structure in Firestore](https://github.com/firestoreworkshop/frontend/wiki/Database-structure)
 
 # Task 3
-[The first streps](https://github.com/firestoreworkshop/frontend/wiki/The-first-steps-of-the-workshop)
+[The first steps](https://github.com/firestoreworkshop/frontend/wiki/The-first-steps-of-the-workshop)
 
 # Task 4
 In ` home.component.ts`:
