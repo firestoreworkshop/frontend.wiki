@@ -1,4 +1,4 @@
-Firebase is a mobile and web application development platform. You can think of it like google coud lite. Easier to use, and less complex, but sill alot of cool features.
+Firebase is a mobile and web application development platform. You can think of it like google coud lite. Easier to use, and less complex, but still alot of cool features.
 
 It has a lot of products, but we will focus on (and use) the following:
 * Authentication = Create and manage users easily
