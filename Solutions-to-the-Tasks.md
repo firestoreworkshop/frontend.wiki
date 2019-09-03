@@ -19,7 +19,7 @@ updateQuery() {
     this.restaurants = this.firestore.collection<Restaurant>(
       'restaurants',
       (reference => reference.where('freeDelivery', '==', true).where('averagePrice', '<', 500))
-    ).snapshotChanges().pipe(map(stream => this.mapStream(stream)));
+    ).valueChanges({ idField: 'id' });
   }
 ```
 
@@ -30,7 +30,7 @@ In ` home.component.ts`:
     this.restaurants = this.firestore.collection<Restaurant>(
       'restaurants',
       (reference => reference.where('freeDelivery', '==', true).where('averagePrice', '<', 500).orderBy('averagePrice'))
-    ).snapshotChanges().pipe(map(stream => this.mapStream(stream)));
+    ).valueChanges({ idField: 'id' });
   }
 ```
 
@@ -59,7 +59,7 @@ createQuery(reference: Query) {
     this.restaurants = this.firestore.collection<Restaurant>(
       'restaurants',
       (reference => this.createQuery(reference))
-    ).snapshotChanges().pipe(map(stream => this.mapStream(stream)));
+    ).valueChanges({ idField: 'id' });
   }
 ```
 # Task 5
