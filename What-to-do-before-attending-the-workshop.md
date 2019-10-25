@@ -5,7 +5,7 @@ You will need a few tools installed before attending. Install each of the follow
 * A good front-end editor (we suggest [VSCode](https://code.visualstudio.com/))
 
 
-Clone/download this repo locally and then follow these steps:
+Clone/download this repo locally (the code, not the wiki) and then follow these steps:
 * Open a console window and navigate to the root of the project
 * Run 'npm install'
 
